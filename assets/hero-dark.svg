@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" fill="none">
+  <rect x="0.5" y="0.5" width="879" height="175" rx="8" fill="#0D0D11" stroke="#24242D"/>
+  <!-- subtle 35mm corner registration marks -->
+  <path d="M18 30V18H30M850 18H862V30M18 146V158H30M850 158H862V146" stroke="#3F3F4E" stroke-width="1.2"/>
+  <text x="44" y="48" fill="#8C8C9A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.2">INDEX · IIT JODHPUR '28 · SYSTEMS &amp; FULL-STACK</text>
+  <text x="44" y="96" fill="#F2F0EC" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="400" letter-spacing="-0.5">Rushikesh Vasant Patil</text>
+  <line x1="44" y1="115" x2="836" y2="115" stroke="#22222B" stroke-width="1"/>
+  <text x="44" y="142" fill="#B4B2BE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Building C++ routing engines, real-time web systems, and local-first AI pipelines.</text>
+</svg>
