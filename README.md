@@ -1,4 +1,4 @@
-<div align="center">
+<!-- <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
@@ -83,4 +83,4 @@
 
 **Stack** — `C++` · `TypeScript` · `Python` · `JavaScript` · `SQL` · `Node.js` · `Next.js` · `FastAPI` · `MongoDB` · `PostgreSQL` · `Docker` · `Linux`
 
-**Competitive Programming** — [LeetCode Knight (`1960`, Top 3.5%)](https://leetcode.com/u/Rushikesh127/) · [Codeforces (`1353`)](https://codeforces.com/profile/killerseven) · `700+` problems solved across LeetCode, Codeforces & CSES
+**Competitive Programming** — [LeetCode Knight (`1960`, Top 3.5%)](https://leetcode.com/u/Rushikesh127/) · [Codeforces (`1353`)](https://codeforces.com/profile/killerseven) · `700+` problems solved across LeetCode, Codeforces & CSES -->
