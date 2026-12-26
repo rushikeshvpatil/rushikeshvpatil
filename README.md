@@ -5,7 +5,7 @@
     <img alt="Rushikesh Vasant Patil — Building C++ routing engines, real-time web systems, and local-first AI pipelines" src="assets/hero-dark.svg" width="100%" />
   </picture>
 </div>
-
+    
 <p align="center">
   <a href="https://www.linkedin.com/in/rushikesh-patil-812852323/">LinkedIn</a>
   &nbsp;·&nbsp;
